@@ -5,7 +5,7 @@
   },
   "github": {
     "username": "LugoStudioGames",
-    "repository": "cats-wallpaper",
+    "repository": "purple-wallpapers",
     "branch": "main"
   },
   "settings": {
@@ -26,11 +26,11 @@
     "backup_ads": "none",
     "ads_unit_id": {
       "admob": {
-        "app_open_id": "ca-app-pub-7814511321784748/2188643668",
-        "banner_id": "ca-app-pub-7814511321784748/9352817810",
-        "interstitial_id": "ca-app-pub-7814511321784748/6726654477",
-        "rewarded_id": "ca-app-pub-7814511321784748/5502855108",
-        "native_id": "ca-app-pub-7814511321784748/3286102919"
+        "app_open_id": "ca-app-pub-7814511321784748/000000",
+        "banner_id": "ca-app-pub-7814511321784748/000000",
+        "interstitial_id": "ca-app-pub-7814511321784748/00000",
+        "rewarded_id": "ca-app-pub-7814511321784748/000000",
+        "native_id": "ca-app-pub-7814511321784748/000000"
       },
       "google_ad_manager": {
         "app_open_id": "/6499/example/app-open",
@@ -98,6 +98,7 @@
   }
 
 }
+
 
 
 
